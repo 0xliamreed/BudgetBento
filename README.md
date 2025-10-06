@@ -8,6 +8,12 @@ Goals
 - Simple monthly envelopes (budgets per category)
 - Human-friendly CLI prompts
 
+Usage (early draft)
+- `bento add 12.50 groceries milk`
+- `bento list 2025-06`
+- `bento envelope groceries 250`
+- `bento report 2025-06`
+
 Roadmap
 - v0: Core data model + local JSON store
 - v1: CLI add/list + monthly rollovers
