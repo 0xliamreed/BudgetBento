@@ -1,0 +1,18 @@
+# Byte-compiled
+.claude
+AGENTS.md
+CLAUDE.md
+# Local data
+.healthharbor/
+# Node/JS
+node_modules/
+dist/
+build/
+coverage/
+*.log
+tmp/
+# Python
+__pycache__/
+*.pyc
+# Env
+.env
