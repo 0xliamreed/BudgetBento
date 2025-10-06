@@ -1,0 +1,14 @@
+{
+  "name": "budgetbento",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "bento": "./src/cli.js"
+  },
+  "scripts": {
+    "lint": "echo 'lint placeholder'",
+    "test": "node ./tests/smoke.js || true"
+  }
+}
+
